@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Word temp files
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output images (optional - remove if you want to track them)
+output_images/
